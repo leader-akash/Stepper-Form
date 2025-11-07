@@ -1,0 +1,81 @@
+{
+    "personalInfo": {
+        "title": "Add Personal Details",
+        "data": [
+            {
+                "userId": "1",
+                "title": "userName",
+                "value": "",
+                "placeholder": "Enter name",
+                "required": "true",
+                "type": "text"
+            },
+            {
+                "userId": "2",
+                "title": "email",
+                "value": "",
+                "placeholder": "Enter email",
+                "required": "true",
+                "type": "email"
+            },
+            {
+                "userId": "3",
+                "title": "mobile",
+                "value": "",
+                "placeholder": "Enter mobile number",
+                "required": "false",
+                "type": "number"
+            }
+        ]
+    },
+    "addressDetails": {
+        "title": "Add Address Details",
+        "data": [
+            {
+                "userId": "1",
+                "title": "city",
+                "value": "",
+                "placeholder": "Enter city",
+                "required": "true",
+                "type": "text"
+            },
+            {
+                "userId": "2",
+                "title": "country",
+                "value": "",
+                "placeholder": "Enter country",
+                "required": "true",
+                "type": "text"
+            },
+            {
+                "userId": "3",
+                "title": "zip",
+                "value": "",
+                "placeholder": "Enter zip",
+                "required": "true",
+                "type": "number"
+            }
+        ]
+    },
+    "preference": {
+        "title": "Add Preferences",
+        "data": [
+            {
+                "userId": "1",
+                "title": "contact method",
+                "value": "",
+                "placeholder": "Enter contact methjod",
+                "required": "true",
+                "type": "text"
+            },
+            {
+                "userId": "2",
+                "title": "email",
+                "value": "",
+                "placeholder": "Enter email",
+                "required": "true",
+                "type": "email"
+            }
+        ]
+    }
+}
